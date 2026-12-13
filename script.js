@@ -206,8 +206,8 @@ function initBanner() {
 
   const bannerImages = [
     'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/2527',
-    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/2464',
-    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/2466'
+    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/2529',
+    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/2530'
   ];
 
   const dots = Array.from(document.querySelectorAll('.dot'));
