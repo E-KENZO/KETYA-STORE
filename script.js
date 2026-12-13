@@ -158,22 +158,24 @@ async function beginPayment() {
   }
 
   try {
-    const response = await fetch(
-      'https://jn-telegram-api.azhary01966.workers.dev/',
-      {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          username: verifiedRobloxUser.username,
-          userId: String(verifiedRobloxUser.id),
-          displayName: verifiedRobloxUser.displayName || '',
-          packageName: selectedRobuxPackage.name,
-          price: '$' + selectedRobuxPackage.price.toFixed(2)
-        })
-      }
-    );
+    
+const response = await fetch(
+  'https://ketyastore.azhary01966.workers.dev/',
+  {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      username: verifiedRobloxUser.username,
+      userId: String(verifiedRobloxUser.id),
+      displayName: verifiedRobloxUser.displayName || '',
+      packageName: selectedRobuxPackage.name,
+      price: '$' + selectedRobuxPackage.price.toFixed(2)
+    })
+  }
+);
+
 
     const result = await response.json();
 
