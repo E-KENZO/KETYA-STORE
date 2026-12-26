@@ -467,7 +467,11 @@ font-size:17px;
 
     padding:14px 18px;
 
-    background:linear-gradient(135deg,#6c2cff,#4f46e5);
+    background: linear-gradient(135deg,
+#B8FFFF,
+#4DEEFF,
+#00C8FF,
+#7DF9FF);
 
     border-radius:0 0 22px 22px;
 
