@@ -992,7 +992,7 @@ font-size:17px;
 }
 /* ===== E-KENZO PLAYER ID LOOK ===== */
 .player-box {
-    background: linear-gradient(145deg, #111638, #171044);
+    background: linear-gradient(180deg, #00E5FF, #0066FF);
     color: #fff;
     border: 1px solid #5425b8;
     border-radius: 22px;
