@@ -9,7 +9,7 @@
 }
 
 body{
-    background:#0f172a;
+    background: linear-gradient(135deg,#B8FFFF,#4DEEFF,#00C8FF,#0066FF);
     font-family:Arial,sans-serif;
     color:#fff;
 }
